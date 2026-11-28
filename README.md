@@ -41,21 +41,19 @@ Linux, self-hosting, networking, homelabs, operating systems and game compatibil
 
 ## Selected projects
 
-A selection of my own repositories, spanning cloud products, desktop software and system utilities.
+A selection of my own projects, spanning cloud products, desktop software and system utilities.
 
 | Project | What I'm building | Core technology |
 | :--- | :--- | :--- |
 | **[Convertix](https://github.com/louisboii747/Convertix)** · [Website](https://convertix.uk/) | A file conversion platform for the web and Apple devices, with shared accounts and an event-driven AWS processing pipeline. | Next.js, SwiftUI, Python, AWS, Supabase |
 | **[Diskvio](https://github.com/louisboii747/Diskvio)** | A cross-platform disk and partition explorer. Currently focused on safe, read-only hardware discovery. | Rust, Tauri, React, TypeScript |
-| **[Dockyard](https://github.com/louisboii747/Dockyard)** | A native Windows software workspace aiming to unify package discovery and management. | C#, .NET, WinUI 3 |
+| **Amphora** | A free macOS game compatibility app in early development, aiming to simplify Windows game installation and Wine environments on Apple Silicon. | Swift, SwiftUI, AppKit, Wine |
 | **[HardwareMon](https://github.com/louisboii747/HardwareMon)** | Cross-platform hardware monitoring, telemetry and diagnostics for desktop and Android. | Flutter, Dart, Python, Kotlin |
 
 ### In the works
 
 | Project | Direction |
 | :--- | :--- |
-| **NotchMaster** | An expandable MacBook notch utility exploring native interactions, everyday controls and integrations. |
-| **Amphora** | An early-stage macOS application aiming to simplify Windows game installation and Wine environments on Apple Silicon. |
 | **Independent Linux distribution** | An exploration of operating system development, toolchains and building a Linux userspace from the ground up. |
 
 These are development projects rather than announcements of public releases.
