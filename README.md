@@ -1,143 +1,114 @@
-<h1 align="center">Louis Hinchliffe</h1>
+<!-- LouisDev profile — typography, palette and technology groups inspired by louisdev.uk. -->
 
-<p align="center">
-  <strong>Developer building cloud platforms, native apps, systems software, and ambitious side projects.</strong>
-</p>
+**[lh.](https://louisdev.uk/)** &nbsp; / &nbsp; Personal profile
 
-<p align="center">
-  UK · Cloud & DevOps · Full-stack · Systems · Open Source
-</p>
+# Louis Hinchliffe.
 
-<p align="center">
-  <a href="https://louisdev.uk">LouisDev</a> ·
-  <a href="https://convertix.uk">Convertix</a> ·
-  <a href="https://github.com/louisboii747/NotchMaster">NotchMaster</a> ·
-  <a href="https://www.linkedin.com/in/louishinchliffe/">LinkedIn</a>
-</p>
+**Developer based in the UK.**
 
----
+I build native interfaces and applications for a wide range of platforms — from cloud-backed web products to desktop utilities and systems software.
 
-## Hey, I'm Louis 👋
+[![Portfolio — louisdev.uk](https://img.shields.io/badge/Portfolio-louisdev.uk-242424?style=for-the-badge&labelColor=111111&logo=icloud&logoColor=EDEDED)](https://louisdev.uk/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-242424?style=for-the-badge&labelColor=111111)](https://www.linkedin.com/in/louishinchliffe/)
+[![GitHub repositories](https://img.shields.io/badge/GitHub-Repositories-242424?style=for-the-badge&labelColor=111111&logo=github&logoColor=EDEDED)](https://github.com/louisboii747?tab=repositories)
 
-I'm a UK-based student developer with a big interest in **cloud engineering, DevOps, infrastructure, native apps, and systems software**.
-
-I like building things end-to-end: the UI, the APIs behind it, the cloud infrastructure it runs on, the CI/CD that ships it, and the monitoring that tells me when I broke something.
-
-A lot of my projects start as “what if I built this properly?” and then somehow end up involving containers, queues, native apps, infrastructure-as-code, or all four.
-
-## What I'm building
-
-### [NotchMaster](https://github.com/louisboii747/NotchMaster)
-
-An expandable notch utility for **Apple Silicon Macs**, built with **Swift, SwiftUI, and AppKit**.
-
-The current prototype includes hover expansion, a live clock and date, native menu bar controls, saved settings, and Launch at Login integration. The aim is to make the MacBook notch a useful place for everyday controls and information.
-
-**Status:** Working prototype, with plugins and further integrations planned. No public release yet.
+[About](#a-little-about-me) &nbsp; · &nbsp; [Projects](#selected-projects) &nbsp; · &nbsp; [Stack](#tools-i-work-with) &nbsp; · &nbsp; [Connect](#connect)
 
 ---
 
-### Amphora
+## A little about me
 
-A macOS game compatibility project aiming to bring **Wine environments, Windows game installation, and troubleshooting** into one native app.
+I'm a student developer interested in cloud engineering, native applications and systems software. I enjoy building the whole product: the interface, backend, infrastructure and automation behind it.
 
-The planned stack is **Swift, SwiftUI, AppKit, and Wine**, initially targeting Apple Silicon. I want the simple install-and-play path and the more advanced bottle and runtime controls to feel at home on a Mac.
+<details>
+<summary><b>Cloud &amp; automation</b></summary>
 
-**Status:** Early design and planning; the runnable app and compatibility integrations are still to be built.
+I build file-processing workflows with AWS, containers and queues, and work with Terraform, Ansible and GitHub Actions to automate infrastructure and delivery.
 
----
+</details>
+<details>
+<summary><b>Native apps &amp; systems</b></summary>
 
-### [Convertix](https://github.com/louisboii747/Convertix)
+I work with SwiftUI, AppKit, Flutter, WinUI 3 and Rust to explore native desktop and mobile experiences, hardware telemetry, storage and developer tools.
 
-A cross-platform file conversion product for the **web, iOS, iPadOS, and macOS**.
+</details>
+<details>
+<summary><b>Other interests</b></summary>
 
-The web app uses **Next.js, React, and TypeScript**, alongside a native **SwiftUI** Apple app. Both share **Supabase** accounts and conversion history.
+Linux, self-hosting, networking, homelabs, operating systems and game compatibility. I like understanding what happens underneath the interface as much as I enjoy designing it.
 
-The cloud pipeline uses **Python, AWS Lambda, API Gateway, S3, SQS, ECS/Fargate, ECR, CloudWatch, Docker, and Terraform**. Files upload directly to S3, jobs go through SQS to autoscaling container workers, and results come back through temporary download URLs.
+</details>
 
-**Live:** [convertix.uk](https://convertix.uk)
+## Selected projects
 
----
+A selection of my own repositories, spanning cloud products, desktop software and system utilities.
 
-### [LouisDev](https://louisdev.uk)
+| Project | What I'm building | Core technology |
+| :--- | :--- | :--- |
+| **[Convertix](https://github.com/louisboii747/Convertix)** · [Website](https://convertix.uk/) | A file conversion platform for the web and Apple devices, with shared accounts and an event-driven AWS processing pipeline. | Next.js, SwiftUI, Python, AWS, Supabase |
+| **[Diskvio](https://github.com/louisboii747/Diskvio)** | A cross-platform disk and partition explorer. Currently focused on safe, read-only hardware discovery. | Rust, Tauri, React, TypeScript |
+| **[Dockyard](https://github.com/louisboii747/Dockyard)** | A native Windows software workspace aiming to unify package discovery and management. | C#, .NET, WinUI 3 |
+| **[HardwareMon](https://github.com/louisboii747/HardwareMon)** | Cross-platform hardware monitoring, telemetry and diagnostics for desktop and Android. | Flutter, Dart, Python, Kotlin |
 
-My personal website and a home for the things I build. The current portfolio uses **SvelteKit and TypeScript**, with static deployment through **Cloudflare Pages**.
+### In the works
 
-Alongside the website, I work on the infrastructure around my projects: **Linux servers, networking, self-hosting, and automation**, including Ansible health-check playbooks.
+| Project | Direction |
+| :--- | :--- |
+| **NotchMaster** | An expandable MacBook notch utility exploring native interactions, everyday controls and integrations. |
+| **Amphora** | An early-stage macOS application aiming to simplify Windows game installation and Wine environments on Apple Silicon. |
+| **Independent Linux distribution** | An exploration of operating system development, toolchains and building a Linux userspace from the ground up. |
 
----
+These are development projects rather than announcements of public releases.
 
-### Independent Linux distro
+### Open-source exploration
 
-I'm also working on my own **independent Linux distribution**, taking my interest in Linux and systems software beyond individual applications and into the operating system itself.
+[SkyrimMT fork](https://github.com/louisboii747/skyrimmt) · [WinGet manifests fork](https://github.com/louisboii747/winget-pkgs)
 
-## Other projects
+## Tools I work with
 
-| Project | What it is | Main tech |
-| --- | --- | --- |
-| [Diskvio](https://github.com/louisboii747/Diskvio) | Desktop disk and partition explorer targeting Windows, macOS, and Linux; currently focused on read-only discovery | Rust, Tauri 2, React, TypeScript |
-| [HardwareMon](https://github.com/louisboii747/HardwareMon) | Hardware telemetry, analytics, and diagnostics for desktop and Android | Flutter, Dart, Python, FastAPI, Kotlin, Jetpack Compose |
-| [Dockyard](https://github.com/louisboii747/Dockyard) | A native Windows package manager and software workspace in early development | C#, .NET, WinUI 3, XAML |
+The same four technology groups you'll find on [louisdev.uk](https://louisdev.uk/#stack).
 
-## Tech I work with
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-242424?style=flat-square&logo=typescript&logoColor=EDEDED) ![Python](https://img.shields.io/badge/Python-242424?style=flat-square&logo=python&logoColor=EDEDED) ![Rust](https://img.shields.io/badge/Rust-242424?style=flat-square&logo=rust&logoColor=EDEDED) ![Swift](https://img.shields.io/badge/Swift-242424?style=flat-square&logo=swift&logoColor=EDEDED) ![C#](https://img.shields.io/badge/C%23-242424?style=flat-square&logo=dotnet&logoColor=EDEDED) ![C++](https://img.shields.io/badge/C%2B%2B-242424?style=flat-square&logo=cplusplus&logoColor=EDEDED) ![Dart](https://img.shields.io/badge/Dart-242424?style=flat-square&logo=dart&logoColor=EDEDED)
+
+**Frontend & apps**
+
+![React](https://img.shields.io/badge/React-242424?style=flat-square&logo=react&logoColor=EDEDED) ![Next.js](https://img.shields.io/badge/Next.js-242424?style=flat-square&logo=nextdotjs&logoColor=EDEDED) ![Svelte](https://img.shields.io/badge/Svelte-242424?style=flat-square&logo=svelte&logoColor=EDEDED) ![Flutter](https://img.shields.io/badge/Flutter-242424?style=flat-square&logo=flutter&logoColor=EDEDED) ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-242424?style=flat-square&logo=unrealengine&logoColor=EDEDED)
+
+**Backend & data**
+
+![Supabase](https://img.shields.io/badge/Supabase-242424?style=flat-square&logo=supabase&logoColor=EDEDED) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-242424?style=flat-square&logo=postgresql&logoColor=EDEDED) ![FastAPI](https://img.shields.io/badge/FastAPI-242424?style=flat-square&logo=fastapi&logoColor=EDEDED)
+
+**Cloud & infrastructure**
+
+![AWS](https://img.shields.io/badge/AWS-242424?style=flat-square&logo=amazonwebservices&logoColor=EDEDED) ![Docker](https://img.shields.io/badge/Docker-242424?style=flat-square&logo=docker&logoColor=EDEDED) ![Terraform](https://img.shields.io/badge/Terraform-242424?style=flat-square&logo=terraform&logoColor=EDEDED) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-242424?style=flat-square&logo=githubactions&logoColor=EDEDED) ![Linux](https://img.shields.io/badge/Linux-242424?style=flat-square&logo=linux&logoColor=EDEDED)
+
+**Also working with:** SwiftUI, AppKit, WinUI 3, Tauri, Kotlin, Jetpack Compose, SvelteKit, Ansible, Cloudflare and Vercel.
+
+## LouisDev
+
+[![Personal portfolio](https://img.shields.io/badge/lh.-louisdev.uk-242424?style=flat-square&labelColor=111111)](https://louisdev.uk/)
+![SvelteKit](https://img.shields.io/badge/SvelteKit-242424?style=flat-square&logo=svelte&logoColor=EDEDED) ![TypeScript](https://img.shields.io/badge/TypeScript-242424?style=flat-square&logo=typescript&logoColor=EDEDED) ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-242424?style=flat-square&logo=cloudflare&logoColor=EDEDED)
+
+My personal website is a minimal home for my developer profile, technology stack and interests. Built with SvelteKit and TypeScript, with static deployment through Cloudflare Pages.
+
+[Visit the website](https://louisdev.uk/) · [About me](https://louisdev.uk/#about) · [Technology stack](https://louisdev.uk/#stack)
+
+<details>
+<summary><b>GitHub activity</b></summary>
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift">
-  <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" alt="Dart">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
+  <img width="420" src="https://github-readme-stats.vercel.app/api?username=louisboii747&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics">
 </p>
-
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white" alt="Terraform">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white" alt="Ansible">
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare">
+  <img width="420" src="https://streak-stats.demolab.com?user=louisboii747&amp;theme=transparent&amp;hide_border=true" alt="GitHub contribution streak">
 </p>
 
-| Area | Tools and frameworks |
-| --- | --- |
-| Web | Next.js, React, SvelteKit, TypeScript, Tailwind CSS |
-| Apple apps | SwiftUI, AppKit, Swift Concurrency, App Intents, WidgetKit, ActivityKit |
-| Windows apps | .NET, WinUI 3, Windows App SDK, XAML |
-| Cross-platform desktop | Tauri, Flutter |
-| Android | Kotlin, Jetpack Compose |
-| Backend & data | Python, FastAPI, Supabase, PostgreSQL, SQLite |
-| Hosting & delivery | AWS, Cloudflare Pages, Vercel, Docker, Terraform, Ansible, GitHub Actions |
-
-I also work with **C++ and Unreal Engine**, and enjoy exploring how software interacts with the hardware underneath it.
-
-## What interests me
-
-- Cloud infrastructure and distributed systems
-- DevOps, automation, CI/CD, and infrastructure-as-code
-- Native desktop and mobile applications
-- Systems programming, operating systems, and hardware telemetry
-- Self-hosting, Linux, networking, and homelabs
-- Developer tools and open-source software
-- Building products that go beyond the prototype stage
-
-## GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=louisboii747&show_icons=true&theme=transparent&hide_border=true" alt="Louis' GitHub stats">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=louisboii747&theme=transparent&hide_border=true" alt="GitHub streak">
-</p>
+</details>
 
 ---
 
-<p align="center">
-  <a href="https://louisdev.uk">Website</a> ·
-  <a href="https://www.linkedin.com/in/louishinchliffe/">LinkedIn</a>
-</p>
+## Connect
+
+[Website](https://louisdev.uk/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/louishinchliffe/) &nbsp; · &nbsp; [All repositories](https://github.com/louisboii747?tab=repositories)
