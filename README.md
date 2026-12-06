@@ -6,7 +6,7 @@
 
 **Developer based in the UK.**
 
-I build native interfaces and applications for a wide range of platforms — from cloud-backed web products to desktop utilities and systems software.
+I build web products, native applications and desktop utilities.
 
 [![Portfolio — louisdev.uk](https://img.shields.io/badge/Portfolio-louisdev.uk-242424?style=for-the-badge&labelColor=111111&logo=icloud&logoColor=EDEDED)](https://louisdev.uk/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-242424?style=for-the-badge&labelColor=111111)](https://www.linkedin.com/in/louishinchliffe/)
@@ -18,53 +18,16 @@ I build native interfaces and applications for a wide range of platforms — fro
 
 ## A little about me
 
-I'm a student developer interested in cloud engineering, native applications and systems software. I enjoy building the whole product: the interface, backend, infrastructure and automation behind it.
-
-<details>
-<summary><b>Cloud &amp; automation</b></summary>
-
-I build file-processing workflows with AWS, containers and queues, and work with Terraform, Ansible and GitHub Actions to automate infrastructure and delivery.
-
-</details>
-<details>
-<summary><b>Native apps &amp; systems</b></summary>
-
-I work with SwiftUI, AppKit, Flutter, WinUI 3 and Rust to explore native desktop and mobile experiences, hardware telemetry, storage and developer tools.
-
-</details>
-<details>
-<summary><b>Other interests</b></summary>
-
-Linux, self-hosting, networking, homelabs, operating systems and game compatibility. I like understanding what happens underneath the interface as much as I enjoy designing it.
-
-</details>
+I'm a student developer interested in cloud engineering, native apps and systems software. I also enjoy Linux, self-hosting, networking and homelabs.
 
 ## Selected projects
 
-A selection of my own projects, spanning cloud products, desktop software and system utilities.
-
 | Project | What I'm building | Core technology |
 | :--- | :--- | :--- |
-| **[Convertix](https://github.com/louisboii747/Convertix)** · [Website](https://convertix.uk/) | A file conversion platform for the web and Apple devices, with shared accounts and an event-driven AWS processing pipeline. | Next.js, SwiftUI, Python, AWS, Supabase |
-| **[Diskvio](https://github.com/louisboii747/Diskvio)** | A cross-platform disk and partition explorer. Currently focused on safe, read-only hardware discovery. | Rust, Tauri, React, TypeScript |
-| **Amphora** | A free macOS game compatibility app in early development, aiming to simplify Windows game installation and Wine environments on Apple Silicon. | Swift, SwiftUI, AppKit, Wine |
+| **[Convertix](https://github.com/louisboii747/Convertix)** · [Website](https://convertix.uk/) | File conversion for the web and Apple devices, powered by AWS. | Next.js, SwiftUI, Python, AWS, Supabase |
 | **[HardwareMon](https://github.com/louisboii747/HardwareMon)** | Cross-platform hardware monitoring, telemetry and diagnostics for desktop and Android. | Flutter, Dart, Python, Kotlin |
 
-### In the works
-
-| Project | Direction |
-| :--- | :--- |
-| **Independent Linux distribution** | An exploration of operating system development, toolchains and building a Linux userspace from the ground up. |
-
-These are development projects rather than announcements of public releases.
-
-### Open-source exploration
-
-[SkyrimMT fork](https://github.com/louisboii747/skyrimmt) · [WinGet manifests fork](https://github.com/louisboii747/winget-pkgs)
-
 ## Tools I work with
-
-The same four technology groups you'll find on [louisdev.uk](https://louisdev.uk/#stack).
 
 **Languages**
 
@@ -83,15 +46,6 @@ The same four technology groups you'll find on [louisdev.uk](https://louisdev.uk
 ![AWS](https://img.shields.io/badge/AWS-242424?style=flat-square&logo=amazonwebservices&logoColor=EDEDED) ![Docker](https://img.shields.io/badge/Docker-242424?style=flat-square&logo=docker&logoColor=EDEDED) ![Terraform](https://img.shields.io/badge/Terraform-242424?style=flat-square&logo=terraform&logoColor=EDEDED) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-242424?style=flat-square&logo=githubactions&logoColor=EDEDED) ![Linux](https://img.shields.io/badge/Linux-242424?style=flat-square&logo=linux&logoColor=EDEDED)
 
 **Also working with:** SwiftUI, AppKit, WinUI 3, Tauri, Kotlin, Jetpack Compose, SvelteKit, Ansible, Cloudflare and Vercel.
-
-## LouisDev
-
-[![Personal portfolio](https://img.shields.io/badge/lh.-louisdev.uk-242424?style=flat-square&labelColor=111111)](https://louisdev.uk/)
-![SvelteKit](https://img.shields.io/badge/SvelteKit-242424?style=flat-square&logo=svelte&logoColor=EDEDED) ![TypeScript](https://img.shields.io/badge/TypeScript-242424?style=flat-square&logo=typescript&logoColor=EDEDED) ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-242424?style=flat-square&logo=cloudflare&logoColor=EDEDED)
-
-My personal website is a minimal home for my developer profile, technology stack and interests. Built with SvelteKit and TypeScript, with static deployment through Cloudflare Pages.
-
-[Visit the website](https://louisdev.uk/) · [About me](https://louisdev.uk/#about) · [Technology stack](https://louisdev.uk/#stack)
 
 <details>
 <summary><b>GitHub activity</b></summary>
